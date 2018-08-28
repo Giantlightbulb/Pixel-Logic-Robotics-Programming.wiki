@@ -1,1 +1,1 @@
-Omni-Directional Drive Train:
+Contains an explanations of different drive train configurations or control systems.
