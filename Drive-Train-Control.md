@@ -1,1 +1,1 @@
-Contains an explanations of different drive train configurations or control systems.
+Contains explanations of different drive train configurations or control systems with some examples.
