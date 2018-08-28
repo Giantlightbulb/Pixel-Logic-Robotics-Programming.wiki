@@ -1,2 +1,2 @@
 While currently empty this page will refer to all planning or concepts used in Autonomous.
-For programs go to Autonomous Programs.
+For programs go to [Autonomous Programs](https://github.com/Giantlightbulb/Pixel-Logic-Robotics-Programming/wiki/Autonomous-Programs).
