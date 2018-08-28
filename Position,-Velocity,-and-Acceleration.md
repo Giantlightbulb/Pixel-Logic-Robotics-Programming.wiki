@@ -1,1 +1,1 @@
-Provides an overview of different acceleration, velocity, and position functions for the purpose of programmed acceleration, velocity, or position. The applications include: reaching a particular velocity, applying a force through impulse, or reaching a position.
+Provides an overview of different acceleration, velocity, and position functions for the purpose of programmed acceleration, velocity, or position. Applications include: reaching a particular velocity, applying a force through impulse, or reaching a position.
