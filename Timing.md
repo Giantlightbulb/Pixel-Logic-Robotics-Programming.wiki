@@ -1,1 +1,1 @@
-Inverse Functions
+Addresses implementation of timing control and provides the inverse of various acceleration, velocity, and position functions for determining the timing of certain events. Applications include: finding time to travel a certain distance or accelerate.
