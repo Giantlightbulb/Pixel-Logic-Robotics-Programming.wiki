@@ -1,1 +1,1 @@
-Proportional-Integral-Derivative Controller
+Contains an explanation of Proportional-Integral-Derivative Controller and our planned implementations.
