@@ -1,1 +1,1 @@
-Functions:
+Provides an overview of different acceleration, velocity, and position functions for the purpose of programmed acceleration.
